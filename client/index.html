@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>holdout</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #07080b; color: #d8d2c4; font: 14px/1.4 ui-monospace, Menlo, Consolas, monospace; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hud { position: fixed; left: 16px; bottom: 14px; white-space: pre; text-shadow: 0 1px 2px #000; pointer-events: none; }
+  #top { position: fixed; left: 0; right: 0; top: 12px; text-align: center; font-size: 18px; letter-spacing: 1px; text-shadow: 0 1px 3px #000; pointer-events: none; }
+  #net { position: fixed; right: 16px; bottom: 14px; white-space: pre; opacity: 0.7; text-align: right; pointer-events: none; }
+  #cross { position: fixed; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px; border: 1px solid #d8d2c4aa; border-radius: 50%; pointer-events: none; }
+  #start { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; background: #07080bdd; cursor: pointer; }
+  #start h1 { font-weight: 400; letter-spacing: 6px; margin: 0 0 8px; }
+  #start p { margin: 4px; opacity: 0.8; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="top"></div>
+<div id="cross"></div>
+<div id="hud"></div>
+<div id="net"></div>
+<div id="start">
+  <h1>HOLDOUT</h1>
+  <p>find the 6 parts for the car before the nights get too long</p>
+  <p>WASD move, shift sprint, mouse look, click shoot</p>
+  <p>E pick up / install at the car, F board up a door or window</p>
+  <p>click to play</p>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
